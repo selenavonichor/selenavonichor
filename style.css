@@ -30,14 +30,20 @@
   width: 10vw;
 }
 
-.audio_player {}
+.audio_player {
+}
 
 .audio_player button {
     font-size: 5vw;
 }
 
 .track {
-    text-align: justify;
+    text-align: left;
+    left: 0;
+}
+
+.track button{
+    text-align: left;
 }
 
 * {
